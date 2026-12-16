@@ -1,0 +1,244 @@
+{
+  "sections": [
+    {
+      "type": "hero",
+      "image": "bundle://media/argent-01.jpg",
+      "title": "Большая\nсезонная\nраспродажа",
+      "subtitle": "Скидки до −50% на новинки сезона",
+      "action": "Смотреть",
+      "link": "idol://collection/sale?title=Распродажа",
+      "position": 1,
+      "total": 4
+    },
+    {
+      "type": "audiences",
+      "items": [
+        {
+          "id": "women",
+          "title": "Женщинам"
+        },
+        {
+          "id": "men",
+          "title": "Мужчинам"
+        },
+        {
+          "id": "gifts",
+          "title": "Подарки"
+        }
+      ]
+    },
+    {
+      "type": "categories",
+      "items": [
+        {
+          "id": "sale",
+          "title": "Sale −50%",
+          "image": "bundle://media/id6391980710_50_00.jpg",
+          "isSale": true,
+          "link": "idol://collection/sale?title=Распродажа"
+        },
+        {
+          "id": "dresses",
+          "title": "Платья",
+          "image": "bundle://media/id6421131707_50_00.jpg",
+          "link": "idol://collection/dresses?title=Платья"
+        },
+        {
+          "id": "knitwear",
+          "title": "Трикотаж",
+          "image": "bundle://media/id6382344107_33_00.jpg",
+          "link": "idol://collection/knitwear?title=Трикотаж"
+        },
+        {
+          "id": "outerwear",
+          "title": "Верхняя одежда",
+          "image": "bundle://media/id6392365208_50_00.jpg",
+          "link": "idol://collection/outerwear?title=Верхняя одежда"
+        },
+        {
+          "id": "accessories",
+          "title": "Аксессуары",
+          "image": "bundle://media/id6421180070_7_00.jpg",
+          "link": "idol://collection/accessories?title=Аксессуары"
+        },
+        {
+          "id": "skirts",
+          "title": "Юбки",
+          "image": "bundle://media/id6411091311_50_00.jpg",
+          "link": "idol://collection/skirts?title=Юбки"
+        }
+      ]
+    },
+    {
+      "type": "product_rail",
+      "id": "new",
+      "title": "Новинки",
+      "subtitle": "8 моделей зимней коллекции",
+      "link": "idol://collection/new?title=Новинки",
+      "products": [
+        {
+          "id": "ID6421148703",
+          "name": "Платье Argent из вискозы",
+          "image": "bundle://media/id6421148703_31_00.jpg",
+          "price": 16990,
+          "oldPrice": 25990,
+          "discountPercent": 35,
+          "label": "Новинка"
+        },
+        {
+          "id": "ID6421123651",
+          "name": "Блуза Flare с пайетками",
+          "image": "bundle://media/id6421123651_37_00.jpg",
+          "price": 8990,
+          "oldPrice": 12990,
+          "discountPercent": 31,
+          "label": "Новинка"
+        },
+        {
+          "id": "ID6421131707",
+          "name": "Платье Sonata из шерсти и вискозы",
+          "image": "bundle://media/id6421131707_50_00.jpg",
+          "price": 16990,
+          "oldPrice": 25990,
+          "discountPercent": 35,
+          "label": "Новинка"
+        },
+        {
+          "id": "ID6421180070",
+          "name": "Серьги-подвески с кристаллами",
+          "image": "bundle://media/id6421180070_7_00.jpg",
+          "price": 6990,
+          "oldPrice": 8990,
+          "discountPercent": 22,
+          "label": "Новинка"
+        }
+      ]
+    },
+    {
+      "type": "lookbook",
+      "overline": "Lookbook · праздничный сезон",
+      "title": "Вечерний выход",
+      "subtitle": "Корсеты, бисер и пайетки — для вечеров, которые запоминаются",
+      "image": "bundle://media/id6411094512_50_01.jpg",
+      "featuredProductId": "ID6411094512",
+      "shootTitle": "Из этой съёмки",
+      "products": [
+        {
+          "id": "ID6411094512",
+          "name": "Корсет с баской",
+          "image": "bundle://media/id6411094512_50_00.jpg",
+          "price": 24990,
+          "oldPrice": 29990,
+          "discountPercent": 17
+        },
+        {
+          "id": "ID6411091311",
+          "name": "Юбка миди с контрастной баской",
+          "image": "bundle://media/id6411091311_50_00.jpg",
+          "price": 21990,
+          "oldPrice": 29990,
+          "discountPercent": 27
+        },
+        {
+          "id": "ID6411097711",
+          "name": "Платье миди с вышивкой из бисера",
+          "image": "bundle://media/id6411097711_50_00.jpg",
+          "price": 25990,
+          "oldPrice": 39990,
+          "discountPercent": 35
+        },
+        {
+          "id": "ID6391980710",
+          "name": "Платье-бандо миди из смесовой шерсти",
+          "image": "bundle://media/id6391980710_50_00.jpg",
+          "price": 19990,
+          "oldPrice": 39990,
+          "discountPercent": 50
+        }
+      ]
+    },
+    {
+      "type": "tiles",
+      "items": [
+        {
+          "id": "gifts",
+          "title": "Подарки",
+          "subtitle": "Идеи для близких",
+          "image": "bundle://media/banner-02.jpg",
+          "link": "idol://collection/gifts?title=Подарки"
+        },
+        {
+          "id": "accessories",
+          "title": "Аксессуары",
+          "subtitle": "Сумки и украшения",
+          "image": "bundle://media/banner-04.jpg",
+          "link": "idol://collection/accessories?title=Аксессуары"
+        }
+      ]
+    },
+    {
+      "type": "banner",
+      "id": "men",
+      "overline": "Мужчинам",
+      "title": "Шерсть, кашемир\nи тёплый пух",
+      "action": "Мужская коллекция",
+      "image": "bundle://media/banner-03.jpg",
+      "link": "idol://collection/men?title=Мужчинам"
+    },
+    {
+      "type": "product_rail",
+      "id": "men",
+      "products": [
+        {
+          "id": "ID6382344107",
+          "name": "Джемпер из шерсти и кашемира",
+          "image": "bundle://media/id6382344107_33_00.jpg",
+          "price": 16990,
+          "oldPrice": 25990,
+          "discountPercent": 35,
+          "label": "Хит"
+        },
+        {
+          "id": "ID6392365208",
+          "name": "Пуховик с утеплителем пух-перо",
+          "image": "bundle://media/id6392365208_50_00.jpg",
+          "price": 29990,
+          "oldPrice": 45990,
+          "discountPercent": 35,
+          "label": "3 цвета"
+        },
+        {
+          "id": "ID6402523198",
+          "name": "Свитер из 100% шерсти мериноса",
+          "image": "bundle://media/id6402523198_50_00.jpg",
+          "price": 12990,
+          "oldPrice": 16990,
+          "discountPercent": 24
+        },
+        {
+          "id": "ID6392436916",
+          "name": "Пиджак из 100% шерсти",
+          "image": "bundle://media/id6392436916_50_00.jpg",
+          "price": 29990,
+          "oldPrice": 39990,
+          "discountPercent": 25
+        }
+      ]
+    },
+    {
+      "type": "gift_card",
+      "overline": "Подарочная карта",
+      "title": "Подарите\nвыбор",
+      "action": "Купить сертификат",
+      "image": "bundle://media/banner-01.jpg",
+      "link": "idol://collection/gift-cards?title=Подарочные карты"
+    },
+    {
+      "type": "subscribe",
+      "headline": "−10%",
+      "text": "на первый заказ — подпишитесь на новости IDOL",
+      "action": "Подписаться",
+      "link": "idol://collection/subscribe?title=Подписка"
+    }
+  ]
+}

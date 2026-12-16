@@ -1,0 +1,224 @@
+{
+  "id": "ID6421148703",
+  "article": "ID6421148703",
+  "name": "Платье Argent из вискозы",
+  "url": "https://idol.ru/product/plate-argent-iz-viskozy-id6421148703-31/",
+  "labels": [
+    "Новинка"
+  ],
+  "price": 16990,
+  "oldPrice": 25990,
+  "discountPercent": 35,
+  "bonusPoints": 850,
+  "images": [
+    "bundle://media/argent-02.jpg",
+    "bundle://media/argent-01.jpg",
+    "bundle://media/argent-03.jpg",
+    "bundle://media/argent-04.jpg",
+    "bundle://media/argent-05.jpg",
+    "bundle://media/argent-06.jpg",
+    "bundle://media/argent-07.jpg",
+    "bundle://media/argent-08.jpg"
+  ],
+  "color": "Серебро",
+  "sizes": [
+    {
+      "int": "XS",
+      "ru": "42",
+      "chest": 84,
+      "waist": 65,
+      "hips": 92,
+      "inStock": false
+    },
+    {
+      "int": "S",
+      "ru": "44",
+      "chest": 88,
+      "waist": 69,
+      "hips": 96,
+      "inStock": true
+    },
+    {
+      "int": "M",
+      "ru": "46",
+      "chest": 92,
+      "waist": 73,
+      "hips": 100,
+      "inStock": true
+    },
+    {
+      "int": "L",
+      "ru": "48",
+      "chest": 96,
+      "waist": 77,
+      "hips": 104,
+      "inStock": true
+    },
+    {
+      "int": "XL",
+      "ru": "50",
+      "chest": 100,
+      "waist": 81,
+      "hips": 108,
+      "inStock": false
+    }
+  ],
+  "fitNote": "Полуприлегающий силуэт — по груди изделие 81 см в размере S",
+  "storesCount": 9,
+  "delivery": {
+    "region": "Москва и область",
+    "options": [
+      {
+        "kind": "courier",
+        "title": "Курьером",
+        "eta": "18 декабря",
+        "priceFrom": 0
+      },
+      {
+        "kind": "express",
+        "title": "Экспресс-доставка",
+        "eta": "Сегодня",
+        "priceFrom": 1500
+      },
+      {
+        "kind": "pickup_point",
+        "title": "Пункт выдачи",
+        "eta": "18 декабря",
+        "priceFrom": 0
+      },
+      {
+        "kind": "store",
+        "title": "Самовывоз из 9 магазинов",
+        "eta": "Сегодня",
+        "priceFrom": 0
+      }
+    ]
+  },
+  "description": "Платье Argent выстраивает сдержанный силуэт с акцентом на выразительную линию горловины. Полуприлегающая модель длины миди выполнена из плотной вискозы с люрексом: деликатное мерцание нити проявляется в движении и придаёт поверхности ткани глубину. Двойной воротник-стойка формирует чёткий акцент у лица, продолжая лаконичную линию длинных рукавов. Края изделия обработаны по особой технологии, сохраняющей чистоту отделки. Застёжка на молнию расположена по спинке.",
+  "features": [
+    {
+      "icon": "fabric",
+      "title": "Вискоза\nс люрексом"
+    },
+    {
+      "icon": "collar",
+      "title": "Двойная\nстойка"
+    },
+    {
+      "icon": "zipper",
+      "title": "Молния\nпо спинке"
+    }
+  ],
+  "measurements": {
+    "diagram": "bundle://media/argent-measurements.jpg",
+    "size": "S",
+    "height": 170,
+    "rows": [
+      {
+        "title": "Длина изделия",
+        "cm": 128
+      },
+      {
+        "title": "Обхват груди",
+        "cm": 81
+      },
+      {
+        "title": "Обхват талии",
+        "cm": 72
+      },
+      {
+        "title": "Длина изделия по спинке",
+        "cm": 125
+      },
+      {
+        "title": "Обхват изделия по низу",
+        "cm": 164
+      }
+    ]
+  },
+  "composition": "88% вискоза, 6% полиэстер, 6% полиамид",
+  "care": [
+    "Ручная стирка в холодной воде",
+    "Не отбеливать",
+    "Горизонтальная сушка, не скручивать",
+    "Не гладить",
+    "Бережная химчистка с перхлорэтиленом"
+  ],
+  "info": [
+    {
+      "id": "reviews",
+      "title": "Отзывы",
+      "body": "Отзывы покупателей появятся здесь после подключения сервиса отзывов."
+    },
+    {
+      "id": "returns",
+      "title": "Обмен и возврат",
+      "body": "Условия обмена и возврата описаны в разделе «Обмен и возврат» на idol.ru."
+    }
+  ],
+  "look": {
+    "image": "bundle://media/argent-01.jpg",
+    "items": [
+      {
+        "id": "ID6421148703",
+        "name": "Платье Argent из вискозы",
+        "image": "bundle://media/id6421148703_31_00.jpg",
+        "price": 16990,
+        "oldPrice": 25990,
+        "discountPercent": 35,
+        "label": "Новинка"
+      },
+      {
+        "id": "ID4251847835",
+        "name": "Босоножки из натуральной кожи на шпильке",
+        "image": "bundle://media/sandals-id4251847835.jpg",
+        "price": 12990,
+        "oldPrice": 15990
+      }
+    ]
+  },
+  "pairsWith": [
+    {
+      "id": "ID6401424259",
+      "name": "Шуба-дубленка двусторонняя из овечьего меха",
+      "image": "bundle://media/coat-id6401424259.jpg",
+      "price": 299990,
+      "label": "Новинка"
+    },
+    {
+      "id": "ID6391079812",
+      "name": "Ботфорты из натуральной кожи",
+      "image": "bundle://media/boots-id6391079812.jpg",
+      "price": 29990,
+      "oldPrice": 39990,
+      "discountPercent": 25
+    },
+    {
+      "id": "ID6421180070",
+      "name": "Серьги-подвески с кристаллами",
+      "image": "bundle://media/id6421180070_7_00.jpg",
+      "price": 6990,
+      "oldPrice": 8990,
+      "discountPercent": 22,
+      "label": "Новинка"
+    }
+  ],
+  "similar": [
+    {
+      "id": "ID6401043703",
+      "name": "Платье макси из 100% шерсти",
+      "image": "bundle://media/maxi-dress-id6401043703.jpg",
+      "price": 19990,
+      "oldPrice": 25990,
+      "discountPercent": 23
+    },
+    {
+      "id": "ID4381073714",
+      "name": "Платье миди из шерсти с анималистичным принтом",
+      "image": "bundle://media/animal-dress-id4381073714.jpg",
+      "price": 8990,
+      "oldPrice": 19990,
+      "discountPercent": 55
+    }
+  ]
+}
