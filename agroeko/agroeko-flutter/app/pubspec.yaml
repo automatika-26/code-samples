@@ -1,0 +1,36 @@
+name: agroeco_app
+description: "Пример реализации приложения лояльности АГРОЭКО — composition root."
+publish_to: none
+version: 0.1.0+1
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  catalog_feature:
+    path: ../packages/catalog_feature
+  demo_server:
+    path: ../packages/demo_server
+  home_feature:
+    path: ../packages/home_feature
+  loyalty_api:
+    path: ../packages/loyalty_api
+  product_feature:
+    path: ../packages/product_feature
+  ui_kit:
+    path: ../packages/ui_kit
+
+dev_dependencies:
+  flutter_driver:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

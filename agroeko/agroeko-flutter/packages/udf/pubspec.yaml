@@ -1,0 +1,16 @@
+name: udf
+description: "Однонаправленный поток данных (Reducer, EffectHandler, Store) без сторонних библиотек."
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  meta: ^1.16.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

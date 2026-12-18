@@ -1,0 +1,13 @@
+name: loyalty_api
+description: "Контракт API приложения лояльности — интерфейс, DTO и декораторы. Чистый Dart."
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  meta: ^1.16.0
+
+dev_dependencies:
+  test: ^1.29.0

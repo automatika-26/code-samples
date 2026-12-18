@@ -1,0 +1,21 @@
+name: product_feature
+description: "Карточка товара: цена, акция, упаковки, наличие, описание."
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  meta: ^1.16.0
+  udf:
+    path: ../udf
+  ui_kit:
+    path: ../ui_kit
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

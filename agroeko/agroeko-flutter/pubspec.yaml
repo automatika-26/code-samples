@@ -1,0 +1,19 @@
+name: agroeco_workspace
+description: "Пример реализации мобильного приложения лояльности АГРОЭКО."
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - app
+  - packages/udf
+  - packages/ui_kit
+  - packages/loyalty_api
+  - packages/demo_server
+  - packages/home_feature
+  - packages/catalog_feature
+  - packages/product_feature
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
